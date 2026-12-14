@@ -1,0 +1,1366 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- Primary SEO Meta Tags -->
+  <title>ARA Home Services | Appliance Repair, TV Mounting & Handyman in Chicagoland</title>
+  <meta name="description" content="ARA Home Services provides reliable appliance repair & installation, precision TV & wall mounting, and expert handyman repairs across Geneva, Naperville, Western Suburbs, and Greater Chicagoland. Upfront flat-rate quotes. Call or text (312) 584-0584." />
+  <meta name="keywords" content="appliance repair Chicagoland, TV mounting Geneva IL, handyman Naperville, appliance installation St Charles, wall mounting Western Suburbs, ARA Home Services" />
+  <meta name="author" content="ARA Home Services Group LLC" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://arahomeservice.com/" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://arahomeservice.com/" />
+  <meta property="og:title" content="ARA Home Services | Expert Appliance, Mounting & Handyman Pros" />
+  <meta property="og:description" content="Dependable on-site appliance repair, precision TV mounting, and handyman services across Geneva, Western Suburbs & Greater Chicagoland. Fast scheduling & upfront pricing." />
+  <meta property="og:site_name" content="ARA Home Services" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ARA Home Services | Chicagoland Home Service Pros" />
+  <meta name="twitter:description" content="Appliance repair & installation, precision TV mounting, and handyman repairs. Upfront quotes. Call or text (312) 584-0584." />
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F172A'/%3E%3Cpath d='M14 31L32 15L50 31V50H38V38H26V50H14V31Z' fill='%232563EB'/%3E%3Cpath d='M32 15L50 31H42L32 22L22 31H14L32 15Z' fill='%23F59E0B'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              800: '#1E293B',
+              900: '#0F172A',
+              950: '#090E1A',
+            },
+            cobalt: {
+              50: '#EFF6FF',
+              100: '#DBEAFE',
+              500: '#3B82F6',
+              600: '#2563EB',
+              700: '#1D4ED8',
+            },
+            amber: {
+              400: '#FBBF24',
+              500: '#F59E0B',
+              600: '#D97706',
+            }
+          },
+          boxShadow: {
+            'card': '0 10px 30px -5px rgba(15, 23, 42, 0.08), 0 4px 12px -2px rgba(15, 23, 42, 0.04)',
+            'elevated': '0 20px 40px -10px rgba(15, 23, 42, 0.16)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Custom Utility Styles -->
+  <style>
+    /* Subtle architectural grid overlay for hero */
+    .bg-grid-pattern {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    /* Smooth FAQ accordion transitions */
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .faq-item.active .faq-answer {
+      max-height: 360px;
+    }
+    .faq-item.active .faq-chevron {
+      transform: rotate(180deg);
+    }
+    /* Highlight pulse when service card pre-selects quote form */
+    @keyframes ringPulse {
+      0% { box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.5); }
+      70% { box-shadow: 0 0 0 12px rgba(37, 99, 235, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(37, 99, 235, 0); }
+    }
+    .form-highlight {
+      animation: ringPulse 1.1s ease-out;
+    }
+  </style>
+
+  <!-- Schema.org Structured Data: HomeAndConstructionBusiness / LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "@id": "https://arahomeservice.com/#business",
+    "name": "ARA Home Services",
+    "legalName": "ARA Home Services Group LLC",
+    "url": "https://arahomeservice.com",
+    "telephone": "+1-312-584-0584",
+    "email": "arahomesupport@gmail.com",
+    "priceRange": "$$",
+    "description": "Mobile on-site appliance repair & installation, precision TV & wall mounting, and professional handyman services across Geneva, Western Suburbs, and Greater Chicagoland.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "25 N River Ln, Suite 103 #25473",
+      "addressLocality": "Geneva",
+      "addressRegion": "IL",
+      "postalCode": "60134",
+      "addressCountry": "US"
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Chicago" },
+      { "@type": "City", "name": "Geneva" },
+      { "@type": "City", "name": "St. Charles" },
+      { "@type": "City", "name": "Batavia" },
+      { "@type": "City", "name": "Naperville" },
+      { "@type": "City", "name": "Aurora" },
+      { "@type": "City", "name": "Wheaton" },
+      { "@type": "City", "name": "Downers Grove" },
+      { "@type": "City", "name": "Darien" },
+      { "@type": "City", "name": "Oak Brook" },
+      { "@type": "City", "name": "Schaumburg" },
+      { "@type": "City", "name": "Evanston" }
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Home Repair, Mounting & Appliance Services",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Appliance Repair & Installation"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "TV & Precision Wall Mounting"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Handyman & Home Improvements"
+          }
+        }
+      ]
+    }
+  }
+  </script>
+</head>
+
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-cobalt-600 selection:text-white pb-16 md:pb-0">
+
+  <!-- ===================================================================== -->
+  <!-- 1. TOP ANNOUNCEMENT / UTILITY BAR                                     -->
+  <!-- ===================================================================== -->
+  <div class="bg-navy-950 text-slate-200 text-xs sm:text-sm border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-col sm:flex-row items-center justify-between gap-2">
+      <div class="flex items-center gap-2 text-center sm:text-left">
+        <span class="inline-block w-2 h-2 rounded-full bg-amber-500 animate-pulse shrink-0"></span>
+        <span class="font-medium">Serving Geneva, Western Suburbs &amp; Greater Chicagoland &bull; Fast Scheduling &amp; Upfront Quotes</span>
+      </div>
+      <div class="hidden md:flex items-center gap-5 text-slate-300">
+        <a href="tel:+13125840584" class="hover:text-amber-400 transition-colors flex items-center gap-1.5 font-medium">
+          <svg class="w-3.5 h-3.5 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          Call/Text: (312) 584-0584
+        </a>
+        <span class="text-slate-700">|</span>
+        <a href="mailto:arahomesupport@gmail.com" class="hover:text-amber-400 transition-colors flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5 text-cobalt-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+          </svg>
+          arahomesupport@gmail.com
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 2. STICKY HEADER NAVBAR                                               -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-18 py-3.5">
+        
+        <!-- Custom Brand Logo -->
+        <a href="#" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-11 h-11 rounded-xl bg-navy-900 flex items-center justify-center shadow-sm group-hover:bg-cobalt-600 transition-colors">
+            <!-- Geometric House + Wrench Precision Mark -->
+            <svg class="w-7 h-7" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 19.5L20 7.5L34 19.5" stroke="#F59E0B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M10.5 18V31.5H29.5V18" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M22.8 20.2C21.3 18.7 18.9 18.7 17.4 20.2C16.3 21.3 16 22.9 16.6 24.3L13.5 27.4L15.6 29.5L18.7 26.4C20.1 27 21.7 26.7 22.8 25.6C24.3 24.1 24.3 21.7 22.8 20.2Z" fill="#3B82F6"/>
+            </svg>
+          </div>
+          <div>
+            <span class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-navy-900 block leading-none">
+              ARA <span class="text-cobalt-600">Home Services</span>
+            </span>
+            <span class="text-[11px] font-medium text-slate-500 tracking-wide uppercase block mt-0.5">
+              Appliance &bull; Mounting &bull; Handyman
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
+          <a href="#services" class="hover:text-cobalt-600 transition-colors">Services</a>
+          <a href="#why-ara" class="hover:text-cobalt-600 transition-colors">Why ARA</a>
+          <a href="#process" class="hover:text-cobalt-600 transition-colors">How It Works</a>
+          <a href="#service-area" class="hover:text-cobalt-600 transition-colors">Service Area</a>
+          <a href="#faq" class="hover:text-cobalt-600 transition-colors">FAQ</a>
+        </nav>
+
+        <!-- Desktop Action Buttons -->
+        <div class="hidden md:flex items-center gap-3">
+          <a href="tel:+13125840584" class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl text-sm font-bold text-navy-900 bg-slate-100 hover:bg-slate-200 transition-colors">
+            <svg class="w-4 h-4 text-cobalt-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            (312) 584-0584
+          </a>
+          <a href="#quote-form-card" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-sm font-bold text-navy-950 bg-amber-500 hover:bg-amber-400 shadow-sm transition-all">
+            Get a Free Quote
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Hamburger Button -->
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none">
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 shadow-xl">
+      <nav class="flex flex-col space-y-1 text-base font-semibold text-slate-800">
+        <a href="#services" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-slate-100">Services</a>
+        <a href="#why-ara" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-slate-100">Why Choose ARA</a>
+        <a href="#process" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-slate-100">How It Works</a>
+        <a href="#service-area" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-slate-100">Chicagoland Service Area</a>
+        <a href="#faq" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-slate-100">FAQ</a>
+      </nav>
+      <div class="mt-4 pt-4 border-t border-slate-200 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+        <a href="tel:+13125840584" class="flex items-center justify-center gap-2 py-3 px-4 rounded-xl font-bold text-navy-900 bg-slate-100">
+          Call (312) 584-0584
+        </a>
+        <a href="#quote-form-card" class="mobile-nav-link flex items-center justify-center gap-2 py-3 px-4 rounded-xl font-bold text-navy-950 bg-amber-500">
+          Request Free Quote
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 3. SPLIT HERO SECTION + QUICK QUOTE CARD                              -->
+  <!-- ===================================================================== -->
+  <section class="relative bg-navy-900 text-white overflow-hidden">
+    <!-- Subtle architectural pattern & radial glow -->
+    <div class="absolute inset-0 bg-grid-pattern opacity-80 pointer-events-none"></div>
+    <div class="absolute -top-24 -left-24 w-96 h-96 bg-cobalt-600/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-0 right-0 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Left Column: Value Proposition -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-800/90 border border-slate-700 text-amber-400 text-xs sm:text-sm font-semibold tracking-wide">
+            <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.403 12.652a3 3 0 000-5.304 3 3 0 00-3.75-3.751 3 3 0 00-5.305 0 3 3 0 00-3.751 3.75 3 3 0 000 5.305 3 3 0 003.75 3.751 3 3 0 005.305 0 3 3 0 003.751-3.75zm-2.546-4.46a.75.75 0 00-1.214-.883l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z" clip-rule="evenodd" />
+            </svg>
+            <span>Chicagoland’s Trusted Home Service Pros</span>
+          </div>
+
+          <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.25rem] leading-[1.12] tracking-tight text-white">
+            Expert Appliance Service, Precision Mounting &amp; <span class="text-amber-400">Handyman Repairs.</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
+            Skip the guesswork and wide all-day wait windows. ARA Home Services delivers prompt arrival times, clean &amp; careful workmanship, and straightforward upfront pricing right to your door across Geneva, the Western Suburbs, and Greater Chicagoland.
+          </p>
+
+          <!-- Primary Hero CTAs -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
+            <a href="#quote-form-card" class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl font-bold text-base text-navy-950 bg-amber-500 hover:bg-amber-400 shadow-lg shadow-amber-500/20 transition-all">
+              Request a Free Estimate
+              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.3">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="tel:+13125840584" class="inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-xl font-bold text-base text-white bg-slate-800/90 hover:bg-slate-700 border border-slate-700 transition-all">
+              <svg class="w-5 h-5 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              Call or Text (312) 584-0584
+            </a>
+          </div>
+
+          <!-- Trust Indicators Row -->
+          <div class="pt-4 border-t border-slate-800/90 grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs sm:text-sm font-medium text-slate-300">
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-cobalt-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+              </svg>
+              <span>Upfront Flat-Rate Quotes</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-cobalt-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+              </svg>
+              <span>Clean &amp; Careful Work</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-cobalt-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+              </svg>
+              <span>Flexible Scheduling</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-cobalt-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+              </svg>
+              <span>Local Chicagoland LLC</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Embedded Quick Quote Request Card -->
+        <div class="lg:col-span-5">
+          <div id="quote-form-card" class="bg-white text-slate-900 rounded-2xl p-6 sm:p-7 shadow-elevated border border-slate-100 scroll-mt-24">
+            <div class="flex items-center justify-between mb-4">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-cobalt-600">Fast Response</span>
+                <h2 class="font-display font-bold text-xl sm:text-2xl text-navy-900">Quick Quote Request</h2>
+              </div>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                Available
+              </span>
+            </div>
+
+            <!--
+              ==================================================================
+              OPTIONAL 1-LINE STATIC BACKEND HOOK (Web3Forms / Formspree):
+              To receive automatic background email submissions in addition to or
+              instead of the instant Text/Email modal, set FORM_ENDPOINT_URL in
+              the JavaScript section near the bottom of this file, e.g.:
+              const FORM_ENDPOINT_URL = "https://formspree.io/f/YOUR_FORM_ID";
+              ==================================================================
+            -->
+            <form id="quick-quote-form" class="space-y-3.5" novalidate>
+              <div>
+                <label for="lead-name" class="block text-xs font-bold uppercase tracking-wide text-slate-600 mb-1">Your Name *</label>
+                <input type="text" id="lead-name" name="name" required placeholder="e.g., Sarah Jenkins"
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-cobalt-600 focus:border-cobalt-600 transition" />
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                <div>
+                  <label for="lead-phone" class="block text-xs font-bold uppercase tracking-wide text-slate-600 mb-1">Phone Number *</label>
+                  <input type="tel" id="lead-phone" name="phone" required placeholder="(630) 555-0192"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-cobalt-600 focus:border-cobalt-600 transition" />
+                </div>
+                <div>
+                  <label for="lead-city" class="block text-xs font-bold uppercase tracking-wide text-slate-600 mb-1">City or ZIP *</label>
+                  <input type="text" id="lead-city" name="city" required placeholder="e.g., Geneva / 60134"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-cobalt-600 focus:border-cobalt-600 transition" />
+                </div>
+              </div>
+
+              <div>
+                <label for="lead-service" class="block text-xs font-bold uppercase tracking-wide text-slate-600 mb-1">Service Needed *</label>
+                <select id="lead-service" name="service" required
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm text-slate-900 bg-white focus:outline-none focus:ring-2 focus:ring-cobalt-600 focus:border-cobalt-600 transition">
+                  <option value="Appliance Repair">Appliance Repair</option>
+                  <option value="Appliance Installation">Appliance Installation</option>
+                  <option value="TV & Wall Mounting">TV &amp; Wall Mounting</option>
+                  <option value="Furniture Assembly">Furniture Assembly</option>
+                  <option value="General Handyman Repair">General Handyman Repair</option>
+                  <option value="Other">Other / Multiple Items</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="lead-details" class="block text-xs font-bold uppercase tracking-wide text-slate-600 mb-1">Brief Details / Model Number</label>
+                <textarea id="lead-details" name="details" rows="3" placeholder="Tell us what's happening, TV size & wall type, or appliance brand/model..."
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-cobalt-600 focus:border-cobalt-600 transition"></textarea>
+              </div>
+
+              <!-- Validation Error Banner -->
+              <div id="form-error" class="hidden rounded-xl bg-red-50 border border-red-200 px-3.5 py-2.5 text-xs font-semibold text-red-700">
+                Please fill in your name, phone number, and city/ZIP so we can prepare your quote.
+              </div>
+
+              <button type="submit" id="quote-submit-btn"
+                class="w-full py-3.5 px-5 rounded-xl font-bold text-base text-white bg-cobalt-600 hover:bg-cobalt-700 shadow-md shadow-cobalt-600/20 transition-all flex items-center justify-center gap-2">
+                <span>Get My Free Quote</span>
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/>
+                </svg>
+              </button>
+
+              <p class="text-[11px] text-center text-slate-500 leading-snug pt-0.5">
+                Have photos of your appliance tag or wall? You can also text them directly to <a href="sms:+13125840584" class="font-bold text-cobalt-600 hover:underline">(312) 584-0584</a>.
+              </p>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 4. CORE SERVICES SECTION (3 DETAILED CARDS)                           -->
+  <!-- ===================================================================== -->
+  <section id="services" class="py-16 sm:py-24 bg-slate-50 scroll-mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Heading -->
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="inline-block text-xs font-bold uppercase tracking-widest text-cobalt-600 bg-cobalt-50 border border-cobalt-100 px-3 py-1 rounded-full mb-3">
+          What We Do
+        </span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 tracking-tight">
+          Specialized Home Services Under One Roof
+        </h2>
+        <p class="mt-3.5 text-base sm:text-lg text-slate-600">
+          From diagnosing kitchen &amp; laundry appliances to laser-level TV mounting and home punch-list repairs, every job is completed with professional tools and attention to detail.
+        </p>
+      </div>
+
+      <!-- 3 Service Cards Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+        <!-- CARD 1: Appliance Repair & Installation -->
+        <div class="bg-white rounded-2xl border border-slate-200/90 shadow-card hover:shadow-elevated transition-all flex flex-col justify-between p-7">
+          <div>
+            <div class="w-13 h-13 w-12 h-12 rounded-xl bg-cobalt-50 border border-cobalt-100 text-cobalt-600 flex items-center justify-center mb-5">
+              <!-- Washing Machine / Appliance SVG -->
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <rect width="18" height="20" x="3" y="2" rx="2"/>
+                <circle cx="12" cy="13" r="5"/>
+                <path d="M12 18a2.5 2.5 0 0 0 0-5 2.5 2.5 0 0 1 0-5"/>
+                <path d="M7 5.5h.01M10 5.5h.01"/>
+              </svg>
+            </div>
+
+            <h3 class="font-display font-bold text-xl text-navy-900 mb-2.5">
+              Appliance Repair &amp; Installation
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              Accurate diagnostics, OEM-grade component replacement, and leak-tested installations for major household kitchen and laundry appliances.
+            </p>
+
+            <ul class="space-y-2.5 text-sm text-slate-700 border-t border-slate-100 pt-5">
+              <li class="flex items-start gap-2.5">
+                <svg class="w-4 h-4 text-cobalt-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>Refrigerators &amp; Freezers:</strong> Cooling issues, ice makers, water valves, fans &amp; seals</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-4 h-4 text-cobalt-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>Washers &amp; Dryers:</strong> Drain pumps, heating elements, belts, rollers &amp; no-spin fixes</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-4 h-4 text-cobalt-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>Dishwashers, Ovens &amp; Ranges:</strong> Igniters, elements, latches, drainage &amp; controls</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-4 h-4 text-cobalt-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>New Appliance Hookups:</strong> Dishwashers, over-the-range microwaves, washers, dryers &amp; leveling</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-7 pt-4 border-t border-slate-100 flex gap-2">
+            <button type="button" data-select-service="Appliance Repair"
+              class="book-service-btn w-full py-3 px-4 rounded-xl font-bold text-sm text-cobalt-700 bg-cobalt-50 hover:bg-cobalt-600 hover:text-white transition-colors flex items-center justify-center gap-2">
+              <span>Book Appliance Service</span>
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.3">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- CARD 2: TV & Precision Wall Mounting -->
+        <div class="bg-white rounded-2xl border-2 border-cobalt-600/20 shadow-card hover:shadow-elevated transition-all flex flex-col justify-between p-7 relative">
+          <span class="absolute -top-3 right-6 bg-amber-500 text-navy-950 text-[11px] font-extrabold uppercase tracking-wider px-3 py-0.5 rounded-full shadow-sm">
+            Most Popular
+          </span>
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-cobalt-50 border border-cobalt-100 text-cobalt-600 flex items-center justify-center mb-5">
+              <!-- TV / Display SVG -->
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <rect width="20" height="14" x="2" y="3" rx="2"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 21h8M12 17v4"/>
+              </svg>
+            </div>
+
+            <h3 class="font-display font-bold text-xl text-navy-900 mb-2.5">
+              TV &amp; Precision Wall Mounting
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              Rock-solid structural anchoring and laser-level alignment so your living room, bedroom, or patio screen looks clean and cinema-ready.
+            </p>
+
+            <ul class="space-y-2.5 text-sm text-slate-700 border-t border-slate-100 pt-5">
+              <li class="flex items-start gap-2.5">
+                <svg class="w-4 h-4 text-cobalt-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>All TV Sizes &amp; Styles:</strong> Standard flat-screens, ultra-thin OLEDs &amp; flush Samsung Frame TVs</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-4 h-4 text-cobalt-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>Any Surface Type:</strong> Drywall/wood studs, metal studs, brick, stone &amp; above-fireplace installs</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-4 h-4 text-cobalt-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>Clean Wire Concealment:</strong> In-wall rated cable routing or paintable surface raceways &amp; soundbars</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-4 h-4 text-cobalt-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>Wall Decor &amp; Storage:</strong> Heavy mirrors, floating shelves, curtain rods, blinds &amp; gallery walls</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-7 pt-4 border-t border-slate-100">
+            <button type="button" data-select-service="TV & Wall Mounting"
+              class="book-service-btn w-full py-3 px-4 rounded-xl font-bold text-sm text-white bg-cobalt-600 hover:bg-cobalt-700 transition-colors flex items-center justify-center gap-2">
+              <span>Book Mounting Service</span>
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.3">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- CARD 3: Handyman & Home Improvements -->
+        <div class="bg-white rounded-2xl border border-slate-200/90 shadow-card hover:shadow-elevated transition-all flex flex-col justify-between p-7">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-cobalt-50 border border-cobalt-100 text-cobalt-600 flex items-center justify-center mb-5">
+              <!-- Wrench / Screwdriver Tools SVG -->
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+
+            <h3 class="font-display font-bold text-xl text-navy-900 mb-2.5">
+              Handyman &amp; Home Improvements
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              Knock out your weekend to-do list in a single visit. Ideal for busy homeowners, move-ins, move-outs, and smart home upgrades.
+            </p>
+
+            <ul class="space-y-2.5 text-sm text-slate-700 border-t border-slate-100 pt-5">
+              <li class="flex items-start gap-2.5">
+                <svg class="w-4 h-4 text-cobalt-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>Furniture &amp; Gear Assembly:</strong> Beds, dressers, desks, patio sets, IKEA/Wayfair &amp; fitness gear</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-4 h-4 text-cobalt-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>Smart Home Upgrades:</strong> Smart deadbolts, video doorbells, cameras &amp; smart thermostats</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-4 h-4 text-cobalt-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>Fixture Replacements:</strong> Kitchen/bath faucets, showerheads, disposals &amp; ceiling light fixtures</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-4 h-4 text-cobalt-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span><strong>Repairs &amp; Punch-Lists:</strong> Door hardware/alignment, drywall patching, caulking &amp; trim touch-ups</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-7 pt-4 border-t border-slate-100">
+            <button type="button" data-select-service="General Handyman Repair"
+              class="book-service-btn w-full py-3 px-4 rounded-xl font-bold text-sm text-cobalt-700 bg-cobalt-50 hover:bg-cobalt-600 hover:text-white transition-colors flex items-center justify-center gap-2">
+              <span>Book Handyman Service</span>
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.3">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-7-7 7 7-7 7"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 5. WHY HOMEOWNERS CHOOSE ARA (4 VALUE PILLARS)                        -->
+  <!-- ===================================================================== -->
+  <section id="why-ara" class="py-16 sm:py-24 bg-white border-y border-slate-200/80 scroll-mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="max-w-3xl mb-14">
+        <span class="inline-block text-xs font-bold uppercase tracking-widest text-cobalt-600 bg-cobalt-50 border border-cobalt-100 px-3 py-1 rounded-full mb-3">
+          The ARA Standard
+        </span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 tracking-tight">
+          Why Chicagoland Homeowners Choose ARA
+        </h2>
+        <p class="mt-3 text-base sm:text-lg text-slate-600">
+          Inviting a technician into your home requires trust. We built ARA Home Services around clear communication, neat workspaces, and dependable results.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+        
+        <!-- Pillar 1 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80">
+          <div class="w-11 h-11 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+            </svg>
+          </div>
+          <h3 class="font-display font-bold text-lg text-navy-900 mb-2">Transparent Upfront Pricing</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            You approve a clear, straightforward estimate before any repair or installation begins—never surprise add-on fees at the end of the job.
+          </p>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80">
+          <div class="w-11 h-11 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>
+            </svg>
+          </div>
+          <h3 class="font-display font-bold text-lg text-navy-900 mb-2">Respect for Your Home</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Shoe covers, floor protection pads, careful moving of heavy appliances, and thorough vacuuming/cleanup after drilling or assembly.
+          </p>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80">
+          <div class="w-11 h-11 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+          </div>
+          <h3 class="font-display font-bold text-lg text-navy-900 mb-2">Direct Tech Communication</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            No call-center runaround. Text photos directly to <a href="sms:+13125840584" class="text-cobalt-600 font-semibold hover:underline">(312) 584-0584</a> for fast assessments and real-time arrival updates.
+          </p>
+        </div>
+
+        <!-- Pillar 4 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80">
+          <div class="w-11 h-11 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path stroke-linecap="round" stroke-linejoin="round" d="m9 12 2 2 4-4"/>
+            </svg>
+          </div>
+          <h3 class="font-display font-bold text-lg text-navy-900 mb-2">Done Right the First Time</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Proper stud anchoring, commercial-grade hardware, thorough operational testing, and pride in workmanship we stand behind.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 6. SIMPLE 3-STEP PROCESS SECTION                                      -->
+  <!-- ===================================================================== -->
+  <section id="process" class="py-16 sm:py-24 bg-navy-900 text-white scroll-mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="inline-block text-xs font-bold uppercase tracking-widest text-amber-400 bg-slate-800 border border-slate-700 px-3 py-1 rounded-full mb-3">
+          Simple &amp; Stress-Free
+        </span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl tracking-tight">
+          How Booking With ARA Works
+        </h2>
+        <p class="mt-3 text-slate-300 text-base sm:text-lg">
+          Getting expert help at home takes less than two minutes.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+        
+        <!-- Step 1 -->
+        <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl p-7 relative">
+          <div class="w-11 h-11 rounded-xl bg-amber-500 text-navy-950 font-display font-extrabold text-lg flex items-center justify-center mb-5 shadow-md">
+            1
+          </div>
+          <h3 class="font-display font-bold text-xl text-white mb-2.5">Share Your Project</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Submit our quick quote form above or text a quick photo of your wall, repair item, or appliance model sticker to <a href="sms:+13125840584" class="text-amber-400 font-semibold hover:underline">(312) 584-0584</a>.
+          </p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl p-7 relative">
+          <div class="w-11 h-11 rounded-xl bg-amber-500 text-navy-950 font-display font-extrabold text-lg flex items-center justify-center mb-5 shadow-md">
+            2
+          </div>
+          <h3 class="font-display font-bold text-xl text-white mb-2.5">Get an Upfront Estimate</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            We review your details, provide transparent pricing or diagnostic expectations, and lock in a convenient arrival window that fits your schedule.
+          </p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl p-7 relative">
+          <div class="w-11 h-11 rounded-xl bg-amber-500 text-navy-950 font-display font-extrabold text-lg flex items-center justify-center mb-5 shadow-md">
+            3
+          </div>
+          <h3 class="font-display font-bold text-xl text-white mb-2.5">Relax While We Handle It</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            We arrive on time, complete the installation or repair cleanly, test everything with you, and leave your space spotless.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 7. CHICAGOLAND SERVICE AREA SECTION                                   -->
+  <!-- ===================================================================== -->
+  <section id="service-area" class="py-16 sm:py-24 bg-slate-50 scroll-mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6">
+        <div class="max-w-2xl">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-cobalt-600 bg-cobalt-50 border border-cobalt-100 px-3 py-1 rounded-full mb-3">
+            100% Mobile On-Site Service
+          </span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 tracking-tight">
+            Serving Greater Chicagoland &amp; Suburbs
+          </h2>
+          <p class="mt-3 text-base sm:text-lg text-slate-600">
+            We come directly to your home, condo, or townhome fully equipped across the Fox Valley, DuPage County, Northwest Suburbs, and Chicago Metro.
+          </p>
+        </div>
+        <div class="inline-flex items-center gap-2.5 px-4 py-3 rounded-xl bg-white border border-slate-200 shadow-sm text-sm font-semibold text-navy-900 shrink-0">
+          <svg class="w-5 h-5 text-cobalt-600 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>
+          </svg>
+          <span>Don’t see your town? Call <a href="tel:+13125840584" class="text-cobalt-600 underline">(312) 584-0584</a> to check availability.</span>
+        </div>
+      </div>
+
+      <!-- 4 Regional Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Fox Valley -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <div class="flex items-center gap-2.5 mb-4">
+            <span class="w-2.5 h-2.5 rounded-full bg-cobalt-600"></span>
+            <h3 class="font-display font-bold text-lg text-navy-900">Fox Valley</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Geneva</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">St. Charles</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Batavia</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">North Aurora</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">South Elgin</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Elburn</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Sugar Grove</span>
+          </div>
+        </div>
+
+        <!-- DuPage & Western Suburbs -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <div class="flex items-center gap-2.5 mb-4">
+            <span class="w-2.5 h-2.5 rounded-full bg-cobalt-600"></span>
+            <h3 class="font-display font-bold text-lg text-navy-900">DuPage &amp; Western Suburbs</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Naperville</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Aurora</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Wheaton</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Downers Grove</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Darien</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Oak Brook</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Lombard</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Glen Ellyn</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Hinsdale</span>
+          </div>
+        </div>
+
+        <!-- Northwest Suburbs -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <div class="flex items-center gap-2.5 mb-4">
+            <span class="w-2.5 h-2.5 rounded-full bg-cobalt-600"></span>
+            <h3 class="font-display font-bold text-lg text-navy-900">Northwest Suburbs</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Schaumburg</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Arlington Heights</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Elk Grove Village</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Hoffman Estates</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Palatine</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Mount Prospect</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Carol Stream</span>
+          </div>
+        </div>
+
+        <!-- Chicago Metro & North Shore -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <div class="flex items-center gap-2.5 mb-4">
+            <span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span>
+            <h3 class="font-display font-bold text-lg text-navy-900">Chicago &amp; Near Suburbs</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Chicago</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Evanston</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Oak Park</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Park Ridge</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Skokie</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">La Grange</span>
+            <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Orland Park</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 8. INTERACTIVE FAQ ACCORDION                                          -->
+  <!-- ===================================================================== -->
+  <section id="faq" class="py-16 sm:py-24 bg-white border-t border-slate-200/80 scroll-mt-16">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center mb-12">
+        <span class="inline-block text-xs font-bold uppercase tracking-widest text-cobalt-600 bg-cobalt-50 border border-cobalt-100 px-3 py-1 rounded-full mb-3">
+          Common Questions
+        </span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 tracking-tight">
+          Frequently Asked Questions
+        </h2>
+      </div>
+
+      <div class="space-y-3.5" id="faq-container">
+        
+        <!-- FAQ 1 -->
+        <div class="faq-item active bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden">
+          <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 focus:outline-none">
+            <span class="font-display font-bold text-base sm:text-lg text-navy-900">How does your pricing work?</span>
+            <svg class="faq-chevron w-5 h-5 text-cobalt-600 shrink-0 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="faq-answer px-6">
+            <p class="pb-5 text-sm sm:text-base text-slate-600 leading-relaxed">
+              We provide upfront, flat-rate quotes whenever possible! For TV mounting, appliance installations, furniture assembly, and standard handyman items, we can typically give you an exact quote right over text or phone before arriving. For appliance repairs requiring hands-on troubleshooting, we explain our diagnostic fee upfront and credit it toward your approved repair.
+            </p>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden">
+          <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 focus:outline-none">
+            <span class="font-display font-bold text-base sm:text-lg text-navy-900">How fast can I schedule an appointment?</span>
+            <svg class="faq-chevron w-5 h-5 text-cobalt-600 shrink-0 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="faq-answer px-6">
+            <p class="pb-5 text-sm sm:text-base text-slate-600 leading-relaxed">
+              We frequently offer same-week—and often next-day—appointments across Geneva, the Western Suburbs, and Greater Chicagoland. Texting or calling <a href="tel:+13125840584" class="text-cobalt-600 font-semibold hover:underline">(312) 584-0584</a> is the fastest way to grab our earliest open slot.
+            </p>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden">
+          <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 focus:outline-none">
+            <span class="font-display font-bold text-base sm:text-lg text-navy-900">Can I text photos of my appliance model tag or wall before booking?</span>
+            <svg class="faq-chevron w-5 h-5 text-cobalt-600 shrink-0 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="faq-answer px-6">
+            <p class="pb-5 text-sm sm:text-base text-slate-600 leading-relaxed">
+              Yes—we encourage it! Texting a clear photo of your appliance’s model/serial sticker, your fireplace/wall setup, or your handyman to-do list to <a href="sms:+13125840584" class="text-cobalt-600 font-semibold hover:underline">(312) 584-0584</a> helps us verify parts, bring exact brackets/anchors, and give you an accurate quote right away.
+            </p>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden">
+          <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 focus:outline-none">
+            <span class="font-display font-bold text-base sm:text-lg text-navy-900">Do I need to provide my own TV mount or replacement parts?</span>
+            <svg class="faq-chevron w-5 h-5 text-cobalt-600 shrink-0 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="faq-answer px-6">
+            <p class="pb-5 text-sm sm:text-base text-slate-600 leading-relaxed">
+              Either option works great. If you already purchased a TV bracket, light fixture, faucet, or smart lock, we’re happy to install yours. Need us to supply a heavy-duty tilting/full-motion TV mount, specialty masonry anchors, appliance hookup hoses/cords, or OEM replacement parts? Just let us know when booking and we’ll bring them with us.
+            </p>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden">
+          <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 focus:outline-none">
+            <span class="font-display font-bold text-base sm:text-lg text-navy-900">Which areas around Chicago do you serve?</span>
+            <svg class="faq-chevron w-5 h-5 text-cobalt-600 shrink-0 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div class="faq-answer px-6">
+            <p class="pb-5 text-sm sm:text-base text-slate-600 leading-relaxed">
+              ARA Home Services provides mobile on-site service across Greater Chicagoland—including Geneva, St. Charles, Batavia, Naperville, Aurora, Wheaton, Downers Grove, Darien, Oak Brook, Lombard, Schaumburg, Evanston, and Chicago neighborhoods.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 9. BOTTOM CTA BANNER & PROFESSIONAL FOOTER                            -->
+  <!-- ===================================================================== -->
+  <section class="py-14 sm:py-16 bg-cobalt-600 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row items-center justify-between gap-8 text-center lg:text-left">
+        <div class="max-w-2xl">
+          <span class="inline-block text-xs font-extrabold uppercase tracking-widest bg-cobalt-700/80 text-amber-300 px-3 py-1 rounded-full mb-3">
+            Same-Week Openings Available
+          </span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-4xl tracking-tight">
+            Ready to Check That Repair or Install Off Your List?
+          </h2>
+          <p class="mt-2.5 text-cobalt-100 text-base sm:text-lg">
+            Call or text us directly for fast scheduling and transparent upfront quotes across Chicagoland.
+          </p>
+        </div>
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 w-full sm:w-auto shrink-0">
+          <a href="tel:+13125840584" class="inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-xl font-bold text-base text-navy-950 bg-amber-400 hover:bg-amber-300 shadow-lg transition-all">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.3">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            Call (312) 584-0584
+          </a>
+          <a href="sms:+13125840584" class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl font-bold text-base text-white bg-navy-900 hover:bg-navy-950 shadow-lg transition-all">
+            <svg class="w-5 h-5 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+            Text Us Photos / Info
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-navy-950 text-slate-400 pt-14 pb-12 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-slate-800/80">
+        
+        <!-- Brand Column -->
+        <div class="lg:col-span-5 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-slate-800 flex items-center justify-center">
+              <svg class="w-6 h-6" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M6 19.5L20 7.5L34 19.5" stroke="#F59E0B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M10.5 18V31.5H29.5V18" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M22.8 20.2C21.3 18.7 18.9 18.7 17.4 20.2C16.3 21.3 16 22.9 16.6 24.3L13.5 27.4L15.6 29.5L18.7 26.4C20.1 27 21.7 26.7 22.8 25.6C24.3 24.1 24.3 21.7 22.8 20.2Z" fill="#3B82F6"/>
+              </svg>
+            </div>
+            <span class="font-display font-extrabold text-xl text-white">ARA Home Services</span>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed max-w-md">
+            Dependable mobile on-site appliance repair &amp; installation, precision TV &amp; wall mounting, and skilled handyman improvements across Geneva, the Western Suburbs, and Greater Chicagoland.
+          </p>
+          <p class="text-xs text-slate-500 font-medium">
+            ARA Home Services Group LLC &bull; Illinois Registered Home Services Company
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="lg:col-span-3 space-y-3">
+          <h3 class="font-display font-bold text-sm uppercase tracking-wider text-white">Quick Links</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#quote-form-card" class="hover:text-amber-400 transition-colors">Request a Free Quote</a></li>
+            <li><a href="#services" class="hover:text-amber-400 transition-colors">Appliance Repair &amp; Install</a></li>
+            <li><a href="#services" class="hover:text-amber-400 transition-colors">TV &amp; Wall Mounting</a></li>
+            <li><a href="#services" class="hover:text-amber-400 transition-colors">Handyman &amp; Assembly</a></li>
+            <li><a href="#service-area" class="hover:text-amber-400 transition-colors">Chicagoland Service Area</a></li>
+            <li><a href="#faq" class="hover:text-amber-400 transition-colors">FAQ</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact & Mailing Office -->
+        <div class="lg:col-span-4 space-y-3.5">
+          <h3 class="font-display font-bold text-sm uppercase tracking-wider text-white">Contact &amp; Dispatch</h3>
+          <ul class="space-y-3 text-sm">
+            <li class="flex items-start gap-3">
+              <svg class="w-4 h-4 text-amber-400 shrink-0 mt-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <div>
+                <a href="tel:+13125840584" class="text-white font-bold hover:text-amber-400 transition-colors">(312) 584-0584</a>
+                <span class="block text-xs text-slate-500">Call or Text 7 Days a Week</span>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg class="w-4 h-4 text-cobalt-500 shrink-0 mt-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+              <a href="mailto:arahomesupport@gmail.com" class="text-slate-300 hover:text-amber-400 transition-colors break-all">
+                arahomesupport@gmail.com
+              </a>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg class="w-4 h-4 text-slate-500 shrink-0 mt-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+              <div>
+                <span class="text-slate-300 block">Mailing Office:</span>
+                <span class="text-xs text-slate-400 block">25 N River Ln, Suite 103 #25473, Geneva, IL 60134</span>
+                <span class="text-[11px] text-slate-500 block mt-0.5">(Mobile On-Site Service At Your Location)</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>&copy; <span id="copyright-year">2026</span> ARA Home Services Group LLC. All rights reserved.</p>
+        <p>arahomeservice.com &bull; Greater Chicagoland, Illinois</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- MOBILE STICKY BOTTOM CALL / TEXT CTA BAR                              -->
+  <!-- ===================================================================== -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-navy-950/95 backdrop-blur-md border-t border-slate-800 px-3 py-2.5 shadow-2xl">
+    <div class="grid grid-cols-2 gap-2.5">
+      <a href="tel:+13125840584" class="flex items-center justify-center gap-2 py-3 px-3 rounded-xl font-bold text-sm text-white bg-cobalt-600 active:bg-cobalt-700">
+        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.3">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+        <span>Call Now</span>
+      </a>
+      <a href="sms:+13125840584?&body=Hi%20ARA%20Home%20Services%2C%20I%27d%20like%20a%20quote%20for%3A%20" class="flex items-center justify-center gap-2 py-3 px-3 rounded-xl font-bold text-sm text-navy-950 bg-amber-500 active:bg-amber-400">
+        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.3">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+        </svg>
+        <span>Text Quote</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- ZERO-BACKEND QUOTE CONFIRMATION & INSTANT DISPATCH MODAL              -->
+  <!-- ===================================================================== -->
+  <div id="quote-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-navy-950/75 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-7 shadow-2xl border border-slate-200 relative">
+      
+      <!-- Close Modal Button -->
+      <button type="button" id="close-modal-btn" aria-label="Close modal" class="absolute top-4 right-4 p-2 rounded-xl text-slate-400 hover:text-slate-700 hover:bg-slate-100">
+        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+
+      <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
+        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+        </svg>
+      </div>
+
+      <h3 id="modal-title" class="font-display font-extrabold text-xl text-navy-900">
+        Your Quote Summary Is Ready!
+      </h3>
+      <p id="modal-subtitle" class="mt-1.5 text-sm text-slate-600 leading-relaxed">
+        Choose how you’d like to send your request straight to our dispatch team for the fastest response:
+      </p>
+
+      <!-- Summary Preview Box -->
+      <div id="modal-summary-preview" class="mt-4 p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700 font-mono whitespace-pre-line leading-relaxed"></div>
+
+      <!-- Instant Dispatch Actions -->
+      <div class="mt-5 space-y-2.5">
+        <a id="modal-sms-link" href="sms:+13125840584"
+          class="w-full py-3.5 px-4 rounded-xl font-bold text-sm text-navy-950 bg-amber-500 hover:bg-amber-400 shadow-sm transition flex items-center justify-center gap-2">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.3">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+          </svg>
+          <span>Send via Text Message (Fastest)</span>
+        </a>
+
+        <a id="modal-email-link" href="mailto:arahomesupport@gmail.com"
+          class="w-full py-3.5 px-4 rounded-xl font-bold text-sm text-white bg-cobalt-600 hover:bg-cobalt-700 shadow-sm transition flex items-center justify-center gap-2">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+          </svg>
+          <span>Send via Email</span>
+        </a>
+
+        <button type="button" id="modal-copy-btn"
+          class="w-full py-2.5 px-4 rounded-xl font-semibold text-xs text-slate-700 bg-slate-100 hover:bg-slate-200 transition flex items-center justify-center gap-2">
+          <svg class="w-4 h-4 text-slate-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+          </svg>
+          <span id="copy-btn-label">Copy Details to Clipboard</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- INTERACTIVE JAVASCRIPT                                                -->
+  <!-- ===================================================================== -->
+  <script>
+    (function () {
+      // ---------------------------------------------------------------------
+      // OPTIONAL 1-LINE FORM ENDPOINT (Formspree or Web3Forms):
+      // Paste your endpoint URL below (e.g. "https://formspree.io/f/xxxxxxxx")
+      // if you ever want silent background email delivery in addition to the
+      // instant zero-backend SMS / Email dispatch modal!
+      // ---------------------------------------------------------------------
+      const FORM_ENDPOINT_URL = "";
+
+      // Set dynamic copyright year
+      const yearEl = document.getElementById('copyright-year');
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+
+      // 1. Mobile Drawer Menu Toggle
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileDrawer = document.getElementById('mobile-drawer');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+
+      function closeMobileDrawer() {
+        if (!mobileDrawer) return;
+        mobileDrawer.classList.add('hidden');
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+
+      if (menuBtn && mobileDrawer) {
+        menuBtn.addEventListener('click', function () {
+          const isHidden = mobileDrawer.classList.contains('hidden');
+          if (isHidden) {
+            mobileDrawer.classList.remove('hidden');
+            iconOpen.classList.add('hidden');
+            iconClose.classList.remove('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            closeMobileDrawer();
+          }
+        });
+
+        document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+          link.addEventListener('click', closeMobileDrawer);
+        });
+      }
+
+      // 2. Service Cards -> Smooth Scroll & Pre-select Dropdown in Quote Form
+      const serviceSelect = document.getElementById('lead-service');
+      const quoteFormCard = document.getElementById('quote-form-card');
+      const detailsInput = document.getElementById('lead-details');
+
+      document.querySelectorAll('.book-service-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const targetService = btn.getAttribute('data-select-service');
+          if (serviceSelect && targetService) {
+            serviceSelect.value = targetService;
+          }
+          if (quoteFormCard) {
+            quoteFormCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            quoteFormCard.classList.remove('form-highlight');
+            void quoteFormCard.offsetWidth; // trigger reflow for animation replay
+            quoteFormCard.classList.add('form-highlight');
+          }
+          setTimeout(function () {
+            const nameField = document.getElementById('lead-name');
+            if (nameField && !nameField.value) {
+              nameField.focus({ preventScroll: true });
+            } else if (detailsInput) {
+              detailsInput.focus({ preventScroll: true });
+            }
+          }, 550);
+        });
+      });
+
+      // 3. FAQ Accordion Smooth Toggle
+      document.querySelectorAll('.faq-toggle').forEach(function (toggleBtn) {
+        toggleBtn.addEventListener('click', function () {
+          const parentItem = toggleBtn.closest('.faq-item');
+          const isAlreadyOpen = parentItem.classList.contains('active');
+
+          // Close other items for clean single-open behavior
+          document.querySelectorAll('.faq-item').forEach(function (item) {
+            item.classList.remove('active');
+          });
+
+          if (!isAlreadyOpen) {
+            parentItem.classList.add('active');
+          }
+        });
+      });
+
+      // 4. Quick Quote Form Submission (Zero-Backend + Optional Endpoint Support)
+      const quoteForm = document.getElementById('quick-quote-form');
+      const formError = document.getElementById('form-error');
+      const quoteModal = document.getElementById('quote-modal');
+      const closeModalBtn = document.getElementById('close-modal-btn');
+      const summaryPreview = document.getElementById('modal-summary-preview');
+      const smsLink = document.getElementById('modal-sms-link');
+      const emailLink = document.getElementById('modal-email-link');
+      const copyBtn = document.getElementById('modal-copy-btn');
+      const copyBtnLabel = document.getElementById('copy-btn-label');
+      const modalSubtitle = document.getElementById('modal-subtitle');
+
+      let latestFormattedSummary = '';
+
+      if (quoteForm) {
+        quoteForm.addEventListener('submit', async function (e) {
+          e.preventDefault();
+
+          const nameVal = document.getElementById('lead-name').value.trim();
+          const phoneVal = document.getElementById('lead-phone').value.trim();
+          const cityVal = document.getElementById('lead-city').value.trim();
+          const serviceVal = document.getElementById('lead-service').value;
+          const detailsVal = document.getElementById('lead-details').value.trim() || 'No additional details provided';
+
+          if (!nameVal || !phoneVal || !cityVal) {
+            formError.classList.remove('hidden');
+            return;
+          }
+          formError.classList.add('hidden');
+
+          latestFormattedSummary =
+            'Hi ARA Home Services, I would like a free quote:\n' +
+            '• Name: ' + nameVal + '\n' +
+            '• Phone: ' + phoneVal + '\n' +
+            '• City/ZIP: ' + cityVal + '\n' +
+            '• Service: ' + serviceVal + '\n' +
+            '• Details: ' + detailsVal;
+
+          summaryPreview.textContent = latestFormattedSummary;
+
+          // Build cross-platform SMS & Mailto URI links
+          const encodedBody = encodeURIComponent(latestFormattedSummary);
+          const encodedSubject = encodeURIComponent('Quote Request: ' + serviceVal + ' (' + cityVal + ') - ' + nameVal);
+
+          // Use iOS/Android compatible sms:+13125840584?&body=... syntax
+          smsLink.setAttribute('href', 'sms:+13125840584?&body=' + encodedBody);
+          emailLink.setAttribute('href', 'mailto:arahomesupport@gmail.com?subject=' + encodedSubject + '&body=' + encodedBody);
+
+          // Optional background POST if FORM_ENDPOINT_URL is configured later
+          if (FORM_ENDPOINT_URL) {
+            try {
+              await fetch(FORM_ENDPOINT_URL, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                body: JSON.stringify({
+                  name: nameVal,
+                  phone: phoneVal,
+                  city: cityVal,
+                  service: serviceVal,
+                  details: detailsVal
+                })
+              });
+              modalSubtitle.textContent = 'Your request was logged! Want an even faster reply? Tap below to text us directly (you can attach photos too):';
+            } catch (err) {
+              // Gracefully fall back to zero-backend dispatch links
+            }
+          }
+
+          // Open Modal
+          copyBtnLabel.textContent = 'Copy Details to Clipboard';
+          quoteModal.classList.remove('hidden');
+          quoteModal.classList.add('flex');
+        });
+      }
+
+      // Close modal handlers
+      function hideModal() {
+        quoteModal.classList.add('hidden');
+        quoteModal.classList.remove('flex');
+      }
+
+      if (closeModalBtn) {
+        closeModalBtn.addEventListener('click', hideModal);
+      }
+
+      if (quoteModal) {
+        quoteModal.addEventListener('click', function (e) {
+          if (e.target === quoteModal) {
+            hideModal();
+          }
+        });
+      }
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && quoteModal && !quoteModal.classList.contains('hidden')) {
+          hideModal();
+        }
+      });
+
+      // Clipboard Copy Fallback (iFrame & static browser safe)
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          if (!latestFormattedSummary) return;
+          const tempArea = document.createElement('textarea');
+          tempArea.value = latestFormattedSummary;
+          tempArea.setAttribute('readonly', '');
+          tempArea.style.position = 'fixed';
+          tempArea.style.opacity = '0';
+          document.body.appendChild(tempArea);
+          tempArea.select();
+          try {
+            document.execCommand('copy');
+            copyBtnLabel.textContent = 'Copied! Ready to paste in Text or Email';
+          } catch (err) {
+            copyBtnLabel.textContent = 'Select summary box above to copy';
+          }
+          document.body.removeChild(tempArea);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
